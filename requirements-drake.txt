@@ -1,0 +1,4 @@
+# Optional full-simulation dependency.
+# Drake/PyDrake installation is platform-specific; use this file only on
+# platforms where the drake pip package is supported.
+drake
