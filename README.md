@@ -115,6 +115,10 @@ Figures should be stored under `artifacts/figures/`, and generated comparison ta
 
 ## Reported Performance
 
+![Final controller simulation results](artifacts/figures/final_controller_results.png)
+
+Figure: final-controller simulation results extracted from the submitted report.
+
 The final controller maintained wall contact through the line-drawing phase and achieved average Cartesian tracking error of approximately 0.018 m in the reported simulation, with maximum error around 0.035 m and final steady-state error around 0.015 m. Torque commands remained within the +/-200 Nm actuation limit.
 
 ## Notes
